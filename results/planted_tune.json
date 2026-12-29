@@ -1,0 +1,37 @@
+{
+ "edits": {
+  "new_duty": 22,
+  "dropped_duty": 9,
+  "scope": 12,
+  "wording": 18,
+  "number": 6
+ },
+ "sections": 12,
+ "moved": 49,
+ "both versions, one prompt / haiku": {
+  "edits": 67,
+  "found": 64,
+  "kind": 64,
+  "act": 49,
+  "act_seen": 48,
+  "quiet": 18,
+  "extra": 1,
+  "false_alarm": 1,
+  "seconds": 106,
+  "out": 23156,
+  "in": 87225
+ },
+ "rule-diff / haiku": {
+  "edits": 67,
+  "found": 67,
+  "kind": 67,
+  "act": 49,
+  "act_seen": 49,
+  "quiet": 18,
+  "in": 36748,
+  "out": 19906,
+  "seconds": 92,
+  "calls": 12,
+  "person": 0
+ }
+}

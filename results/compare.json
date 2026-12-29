@@ -1,0 +1,251 @@
+{
+ "parts": [
+  {
+   "part": "12 CFR 1002",
+   "days": 9,
+   "plain": 263,
+   "checked days": 7,
+   "orders found late": 0,
+   "changes": 260,
+   "changes explained": 260,
+   "changes without a rule in the set": 3,
+   "rules": 7,
+   "orders": 87,
+   "orders found": 87,
+   "kinds": {
+    "added": 187,
+    "revised": 59,
+    "pointer": 4,
+    "removed": 13
+   }
+  },
+  {
+   "part": "12 CFR 1003",
+   "days": 6,
+   "plain": 201,
+   "checked days": 6,
+   "orders found late": 6,
+   "changes": 254,
+   "changes explained": 253,
+   "rules": 5,
+   "orders": 52,
+   "orders found": 50,
+   "kinds": {
+    "revised": 48,
+    "moved": 4,
+    "removed": 51,
+    "added": 148,
+    "pointer": 3
+   }
+  },
+  {
+   "part": "12 CFR 1005",
+   "days": 6,
+   "plain": 344,
+   "changes without a rule in the set": 86,
+   "checked days": 3,
+   "orders found late": 31,
+   "changes": 268,
+   "changes explained": 268,
+   "rules": 3,
+   "orders": 44,
+   "orders found": 42,
+   "kinds": {
+    "removed": 49,
+    "added": 258,
+    "moved": 8,
+    "revised": 36,
+    "pointer": 3
+   }
+  },
+  {
+   "part": "12 CFR 1006",
+   "days": 3,
+   "plain": 333,
+   "changes without a rule in the set": 5,
+   "checked days": 2,
+   "orders found late": 0,
+   "changes": 371,
+   "changes explained": 334,
+   "rules": 3,
+   "orders": 27,
+   "orders found": 27,
+   "kinds": {
+    "added": 321,
+    "revised": 12,
+    "removed": 43
+   }
+  },
+  {
+   "part": "12 CFR 1022",
+   "days": 5,
+   "plain": 77,
+   "checked days": 3,
+   "orders found late": 0,
+   "changes": 73,
+   "changes explained": 73,
+   "changes without a rule in the set": 3,
+   "rules": 3,
+   "orders": 13,
+   "orders found": 11,
+   "kinds": {
+    "added": 54,
+    "revised": 8,
+    "removed": 14
+   }
+  },
+  {
+   "part": "12 CFR 1024",
+   "days": 8,
+   "plain": 185,
+   "changes without a rule in the set": 3,
+   "checked days": 5,
+   "orders found late": 0,
+   "changes": 184,
+   "changes explained": 183,
+   "rules": 5,
+   "orders": 51,
+   "orders found": 50,
+   "kinds": {
+    "revised": 27,
+    "removed": 33,
+    "added": 123,
+    "pointer": 4
+   }
+  },
+  {
+   "part": "12 CFR 1026",
+   "days": 21,
+   "plain": 497,
+   "checked days": 17,
+   "changes": 498,
+   "changes explained": 482,
+   "orders found late": 19,
+   "changes without a rule in the set": 8,
+   "rules": 18,
+   "orders": 129,
+   "orders found": 129,
+   "kinds": {
+    "revised": 153,
+    "moved": 8,
+    "added": 313,
+    "removed": 23,
+    "pointer": 9
+   }
+  },
+  {
+   "part": "17 CFR 248",
+   "days": 1,
+   "plain": 79,
+   "checked days": 1,
+   "orders found late": 0,
+   "changes": 87,
+   "changes explained": 87,
+   "rules": 1,
+   "orders": 4,
+   "orders found": 4,
+   "kinds": {
+    "revised": 9,
+    "added": 69,
+    "moved": 1,
+    "removed": 8
+   }
+  },
+  {
+   "part": "17 CFR 275",
+   "days": 18,
+   "plain": 495,
+   "checked days": 13,
+   "orders found late": 9,
+   "changes": 355,
+   "changes explained": 353,
+   "changes without a rule in the set": 143,
+   "rules": 13,
+   "orders": 62,
+   "orders found": 62,
+   "kinds": {
+    "revised": 51,
+    "added": 285,
+    "moved": 4,
+    "removed": 157,
+    "pointer": 1
+   }
+  },
+  {
+   "part": "31 CFR 1010",
+   "days": 24,
+   "plain": 498,
+   "changes without a rule in the set": 31,
+   "checked days": 13,
+   "orders found late": 1,
+   "changes": 471,
+   "changes explained": 461,
+   "rules": 15,
+   "orders": 64,
+   "orders found": 64,
+   "kinds": {
+    "added": 396,
+    "revised": 38,
+    "removed": 58,
+    "moved": 10
+   }
+  },
+  {
+   "part": "31 CFR 1020",
+   "days": 3,
+   "plain": 34,
+   "changes without a rule in the set": 2,
+   "checked days": 1,
+   "orders found late": 0,
+   "changes": 42,
+   "changes explained": 41,
+   "rules": 1,
+   "orders": 6,
+   "orders found": 6,
+   "kinds": {
+    "revised": 7,
+    "moved": 18,
+    "removed": 7,
+    "added": 12
+   }
+  },
+  {
+   "part": "16 CFR 314",
+   "days": 4,
+   "plain": 181,
+   "changes without a rule in the set": 166,
+   "checked days": 2,
+   "orders found late": 3,
+   "changes": 48,
+   "changes explained": 48,
+   "rules": 2,
+   "orders": 12,
+   "orders found": 12,
+   "kinds": {
+    "added": 157,
+    "revised": 15,
+    "moved": 38,
+    "removed": 4
+   }
+  }
+ ],
+ "all": {
+  "days": 108,
+  "plain": 3187,
+  "checked days": 73,
+  "orders found late": 69,
+  "changes": 2911,
+  "changes explained": 2843,
+  "changes without a rule in the set": 450,
+  "rules": 76,
+  "orders": 551,
+  "orders found": 544
+ },
+ "kinds": {
+  "added": 2323,
+  "revised": 463,
+  "pointer": 24,
+  "removed": 460,
+  "moved": 91
+ }
+}

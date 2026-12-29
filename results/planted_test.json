@@ -1,0 +1,63 @@
+{
+ "edits": {
+  "new_duty": 74,
+  "dropped_duty": 29,
+  "scope": 40,
+  "wording": 70,
+  "number": 18
+ },
+ "sections": 40,
+ "moved": 232,
+ "both versions, one prompt / haiku": {
+  "edits": 231,
+  "found": 218,
+  "kind": 217,
+  "act": 161,
+  "act_seen": 153,
+  "quiet": 70,
+  "extra": 12,
+  "false_alarm": 7,
+  "seconds": 377,
+  "out": 81562,
+  "in": 310248
+ },
+ "rule-diff / haiku": {
+  "edits": 231,
+  "found": 231,
+  "kind": 229,
+  "act": 161,
+  "act_seen": 161,
+  "quiet": 70,
+  "in": 132516,
+  "out": 70242,
+  "seconds": 336,
+  "calls": 44,
+  "person": 0
+ },
+ "both versions, one prompt / sonnet": {
+  "edits": 231,
+  "found": 227,
+  "kind": 225,
+  "act": 161,
+  "act_seen": 159,
+  "quiet": 70,
+  "extra": 4,
+  "false_alarm": 2,
+  "seconds": 256,
+  "out": 34495,
+  "in": 309408
+ },
+ "rule-diff / sonnet": {
+  "edits": 231,
+  "found": 231,
+  "kind": 229,
+  "act": 161,
+  "act_seen": 161,
+  "quiet": 70,
+  "in": 121245,
+  "out": 27271,
+  "seconds": 225,
+  "calls": 40,
+  "person": 0
+ }
+}
